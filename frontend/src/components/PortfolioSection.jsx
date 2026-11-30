@@ -2,16 +2,18 @@ import { motion } from 'framer-motion';
 import { useInView } from '../hooks/useInView';
 import SectionHeader from './SectionHeader';
 
-import patelHospitalImg from '../assets/patel-hospital-website.png';
+import AtmosphereCRM from '../assets/Atmosphere-CRM.png';
 import scovilResortImg from '../assets/Air-scovil-resort-website.png';
 import urbanGlowImg from '../assets/Air-urban-glow-salon-spa-website.png';
 import royalsparkImg from '../assets/royalspark-elegance-website.png';
-import pulseImg from '../assets/pluse-gym-website.png'
+import pulseImg from '../assets/pluse-gym-website.png';
+import nexoraCRM from '../assets/nexoraCRM.png'
+
 
 const projects = [
   {
     id: 1,
-    image: patelHospitalImg,
+    image: AtmosphereCRM,
     alt: 'Project showcase 1'
   },
   {
@@ -36,7 +38,7 @@ const projects = [
   },
   {
     id: 6,
-    image: royalsparkImg,
+    image: nexoraCRM,
     alt: 'Project showcase 6'
   }
 ];
@@ -75,7 +77,7 @@ const PortfolioSection = ({ hideHeader = false }) => {
           transform: scale(1.03);
         }
       `}</style>
-      
+
       <div className="container position-relative" style={{ zIndex: 2 }}>
         {/* Section Header */}
         {!hideHeader && (

@@ -36,7 +36,7 @@ function App() {
     try {
       const rawApiUrl = import.meta.env.VITE_API_URL || '/api'
       const apiUrl = rawApiUrl.replace(/\/$/, '')
-      fetch(`${apiUrl}/health`).catch(() => {})
+      fetch(`${apiUrl}/health`).catch(() => { })
     } catch (e) {
       // silent
     }
@@ -55,7 +55,7 @@ function App() {
     return <LoadingScreen />
   }
 
-  const isAdmin = location.pathname === '/workflow-management-portal'
+  const isAdmin = location.pathname === '/webfusion-portal'
 
   return (
     <div className="app-wrapper">
@@ -74,7 +74,7 @@ function App() {
           <Route path="/faq" element={<FAQ />} />
           <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/terms-conditions" element={<TermsConditions />} />
-          <Route path="/workflow-management-portal" element={<AdminDashboard />} />
+          <Route path="/webfusion-portal" element={<AdminDashboard />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
