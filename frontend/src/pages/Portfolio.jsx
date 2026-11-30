@@ -12,7 +12,7 @@ const Portfolio = () => {
         <meta name="description" content="View our portfolio of premium websites, web applications, e-commerce solutions, and digital products." />
       </Helmet>
 
-      <PortfolioSection hideHeader={true} />
+      <PortfolioSection isFullPage={true} hideHeader={true} />
     
       <TestimonialsSection />
     </>
